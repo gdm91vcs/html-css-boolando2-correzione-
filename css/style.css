@@ -1,0 +1,56 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+/* RESET */
+
+/* COMMON */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ul {
+    list-style: none;
+}
+/* COMMON */
+
+/* HEADER */
+.container-header {
+    width: 100%;
+    margin: 0 auto;
+    border: 1px solid black;
+    background-color: #ff6900;
+}
+
+.header-nav-list{
+    display: flex;
+    gap: 10px;
+}
+
+.header-logo {
+    height: 50px;
+}
+/* HEADER */
+
+/* MAIN */
+.container-main {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+    border: 1px solid black;
+}
+/* MAIN */
+
+/* FOOTER */
+.container-footer {
+    width: 100%;
+    margin: 0 auto;
+    border: 1px solid black;
+}
+/* FOOTER */
